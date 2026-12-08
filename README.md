@@ -6,10 +6,6 @@
   </picture>
 <br><br>
 <sub>
-    <a href="mailto:jawad.cherkaoui@ulb.be">jawad.cherkaoui@ulb.be</a>
-    &nbsp;&nbsp;·&nbsp;&nbsp;
-    <a href="https://github.com/9Chrk?tab=repositories">Dépôts</a>
-    &nbsp;&nbsp;·&nbsp;&nbsp;
-    Université libre de Bruxelles
+    Contact : <a href="mailto:jawad.cherkaoui@ulb.be">jawad.cherkaoui@ulb.be</a>
   </sub>
 </div>
