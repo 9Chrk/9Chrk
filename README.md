@@ -6,6 +6,6 @@
   </picture>
 <br><br>
 <sub>
-    Contact : <a href="mailto:jawad.cherkaoui@ulb.be">jawad.cherkaoui@ulb.be</a>
+    Contact : <a href="mailto:contact@9chrk.be">contact@9chrk.be</a>
   </sub>
 </div>
